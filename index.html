@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="te" data-read="te"><head><meta charset="utf-8">
+<title>Anantha Gita: Bhagavad Gita</title>
+<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#123f49"><meta name="apple-mobile-web-app-title" content="Anantha Gita"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="icon" type="image/png" href="icon.png"><link rel="apple-touch-icon" href="icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>@font-face{font-family:"Anek Telugu";font-weight:400;font-display:swap;src:url(fonts/anek-telugu-telugu-400.woff2) format("woff2");unicode-range:U+0951-0952,U+0964-0965,U+0C00-0C7F,U+1CDA,U+1CF2,U+200C-200D,U+25CC}@font-face{font-family:"Anek Telugu";font-weight:400;font-display:swap;src:url(fonts/anek-telugu-latin-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212}@font-face{font-family:"Anek Telugu";font-weight:500;font-display:swap;src:url(fonts/anek-telugu-telugu-500.woff2) format("woff2");unicode-range:U+0951-0952,U+0964-0965,U+0C00-0C7F,U+1CDA,U+1CF2,U+200C-200D,U+25CC}@font-face{font-family:"Anek Telugu";font-weight:500;font-display:swap;src:url(fonts/anek-telugu-latin-500.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212}@font-face{font-family:"Anek Telugu";font-weight:600;font-display:swap;src:url(fonts/anek-telugu-telugu-600.woff2) format("woff2");unicode-range:U+0951-0952,U+0964-0965,U+0C00-0C7F,U+1CDA,U+1CF2,U+200C-200D,U+25CC}@font-face{font-family:"Anek Telugu";font-weight:600;font-display:swap;src:url(fonts/anek-telugu-latin-600.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212}@font-face{font-family:"Anek Telugu";font-weight:700;font-display:swap;src:url(fonts/anek-telugu-telugu-700.woff2) format("woff2");unicode-range:U+0951-0952,U+0964-0965,U+0C00-0C7F,U+1CDA,U+1CF2,U+200C-200D,U+25CC}@font-face{font-family:"Anek Telugu";font-weight:700;font-display:swap;src:url(fonts/anek-telugu-latin-700.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212}@font-face{font-family:"Baloo Tammudu 2";font-weight:600;font-display:swap;src:url(fonts/baloo-tammudu-2-telugu-600.woff2) format("woff2");unicode-range:U+0951-0952,U+0964-0965,U+0C00-0C7F,U+1CDA,U+1CF2,U+200C-200D,U+25CC}@font-face{font-family:"Baloo Tammudu 2";font-weight:600;font-display:swap;src:url(fonts/baloo-tammudu-2-latin-600.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212}@font-face{font-family:"Baloo Tammudu 2";font-weight:700;font-display:swap;src:url(fonts/baloo-tammudu-2-telugu-700.woff2) format("woff2");unicode-range:U+0951-0952,U+0964-0965,U+0C00-0C7F,U+1CDA,U+1CF2,U+200C-200D,U+25CC}@font-face{font-family:"Baloo Tammudu 2";font-weight:700;font-display:swap;src:url(fonts/baloo-tammudu-2-latin-700.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212}</style>
+<style>
+:root{color-scheme:light dark;--fs:18px;--bg:light-dark(#f7faf9,#0b2329);--ink:light-dark(#1f3a40,#e4efee);--soft:light-dark(#4a6569,#a9c3c5);--panel:light-dark(#e7f1f2,#12333b);--line:light-dark(#c3d9db,#29535d);--teal:#1f5c68;--link:light-dark(#1c606c,#93d5d8);--gold:#f3cf8a;--pink:light-dark(#9a4060,#f0adc1);--dawn:linear-gradient(170deg,light-dark(#d8e9ee,#153a49),light-dark(#f3ebe6,#2b3a49) 55%,light-dark(#fbdfca,#4d3a44));--mark:#f6cd7c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}main,main>*,.view{scroll-margin-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs)/1.75 "Anek Telugu","Noto Sans Telugu","Telugu Sangam MN",sans-serif;overflow-x:clip;padding-bottom:84px}
+h1,h2,h3{font-family:"Baloo Tammudu 2","Anek Telugu","Noto Sans Telugu",sans-serif;font-weight:700;line-height:1.35;margin:0;text-wrap:balance}
+h2{font-size:clamp(26px,4vw,34px)}h3{font-size:1.25em}p{margin:0}
+.band{padding:clamp(28px,5vw,56px) max(5vw,18px)}.in{max-width:1080px;margin:auto}.read{max-width:700px;margin:auto}
+button,input{font:inherit;color:inherit}button,a.b{cursor:pointer;min-height:46px;border-radius:23px;border:0;padding:6px 18px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600;line-height:1.4}
+.gold{background:var(--gold);color:#33240c}.line,a.b.line{background:none;border:1.5px solid var(--line);color:var(--link)}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.slo{font-weight:600;line-height:1.9;white-space:pre-line;overflow-wrap:anywhere}.ref{color:var(--soft);font-size:15px}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#book:focus{outline:0}#book{padding-top:52px;position:fixed;inset:0;z-index:20;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;color:#fff;background:radial-gradient(circle at 50% 42%,#2f7580,#17505c 38%,#0c2f39 78%);transition:opacity .9s,scale .9s}#book.bye{opacity:0;scale:1.12;pointer-events:none}
+#book::before{content:"";position:absolute;left:50%;top:44%;width:150vmax;height:150vmax;translate:-50% -50%;background:radial-gradient(circle,#ffe3a6 0,#f6cd7c66 14%,#0000 38%);opacity:.22;transition:opacity 2s;animation:calm 9s ease-in-out infinite}#book.open::before{opacity:.75}
+.bk{--w:min(80vw,360px,calc((100dvh - 270px)*.7));position:relative;width:var(--w);aspect-ratio:7/10;perspective:1700px;cursor:pointer;transition:translate 1.7s cubic-bezier(.45,.05,.25,1);filter:drop-shadow(0 24px 30px #0007)}
+.leaf{position:absolute;inset:0;transform-origin:0 50%;transform-style:preserve-3d;transition:transform 1.7s cubic-bezier(.45,.05,.25,1)}.leaf.turned{transform:rotateY(-172deg)}.leaf:not(.cover){transition-duration:1.25s}
+.f{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:4px 12px 12px 4px;overflow:hidden}.f.bck{transform:rotateY(180deg);border-radius:12px 4px 4px 12px;background:linear-gradient(90deg,#f7ecd9,#ead9bd)}.cover .bck{background:#174a55}
+.cover .frt{background:linear-gradient(90deg,#0a2a33,#1d5b67 7%,#174d58 9%,#1b5763);padding:7% 7% 6%;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center}.cover .frt::after{content:"";position:absolute;inset:3.2%;left:6%;border:2px solid #e9c37a;border-radius:10px;box-shadow:inset 0 0 0 4px #17505c,inset 0 0 0 5px #e9c37a88;pointer-events:none}
+.cover img{width:80%;margin:9% 0 0 3%;aspect-ratio:1/1.12;object-fit:cover;border-radius:50% 50% 10px 10px;border:3px solid #e9c37a;box-shadow:0 0 34px #f6cd7c66}.cover h1{font-size:calc(var(--w)*.15);line-height:1.2;color:#f8dca3;text-shadow:0 2px 3px #0008}html[lang=en] .cover h1{font-size:calc(var(--w)*.125)}.cover p{color:#f3e4c5;font-size:calc(var(--w)*.05);line-height:1.5;margin-bottom:9%}
+.pg .frt{background:linear-gradient(90deg,#dcc7a3,#f8eedc 9%,#fbf4e6 60%,#f5e9d3);color:#33240c;display:flex;flex-direction:column}.pg img{display:block;width:100%;height:53%;object-fit:cover;-webkit-mask:linear-gradient(#000 78%,#0000);mask:linear-gradient(#000 78%,#0000)}.pg div{padding:0 9% 0 11%;flex:1}.pg h2{font-size:calc(var(--w)*.068);color:#8a4a1c;margin-bottom:4px}.pg p{font-size:calc(var(--w)*.057);line-height:1.62;font-weight:500}.pg i{font-style:normal;border-radius:5px;transition:background .12s}.pg i.on{background:var(--mark);box-shadow:0 0 0 3px var(--mark)}
+.pg u{position:absolute;right:7%;bottom:3%;text-decoration:none;font-size:14px;font-weight:600;color:#7a5f38}
+.under{position:absolute;inset:3px -5px -4px 3px;border-radius:4px 12px 12px 4px;background:repeating-linear-gradient(90deg,#e8d7b8 0 1px,#fbf3e2 1px 3px)}
+#book .ft{position:relative;min-height:104px;padding-top:0;display:flex;flex-direction:column;align-items:center;gap:8px}#book .ft .gold{min-width:210px;min-height:50px;font-size:18px}#book .ft .q{background:none;color:#e6f1f0;min-height:44px;font-weight:500;font-size:16px}
+#book .lg{position:absolute;top:calc(12px + var(--st));z-index:2;display:flex;border:1.5px solid #ffffff59;border-radius:23px;overflow:hidden}#book .lg button{min-height:44px;border-radius:0;background:none;font-size:15px}#book .lg button[aria-pressed=true]{background:var(--gold);color:#33240c}
+.mote{position:absolute;bottom:-10px;width:6px;height:6px;border-radius:50%;background:#ffe3a6;filter:blur(1px);opacity:0;animation:mote 9s linear infinite}@keyframes mote{15%{opacity:.8}80%{opacity:.5}100%{opacity:0;translate:24px -92vh}}
+@media(min-width:900px){#book.open .bk{translate:50%}}
+img,canvas,video{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none}
+</style>
+<div id="book" tabindex="-1" role="dialog" aria-modal="true" aria-label="Anantha Gita">
+<span class="mote" style="left:12%"></span><span class="mote" style="left:31%;animation-delay:-3s"></span><span class="mote" style="left:55%;animation-delay:-6s"></span><span class="mote" style="left:74%;animation-delay:-1.6s"></span><span class="mote" style="left:90%;animation-delay:-4.6s"></span>
+<div class="lg"><button data-bl="te">తెలుగు</button><button data-bl="en">English</button></div>
+<div class="bk" id="bk"><div class="under"></div>
+<div class="leaf pg"><div class="f frt" style="padding:0"><img src="krishna.jpg" alt="" style="object-position:50% 22%"><div><h2></h2><p></p></div><u>3 / 3</u></div></div>
+<div class="leaf pg"><div class="f frt" style="padding:0"><img src="arjuna.jpg" alt="" style="object-position:50% 22%"><div><h2></h2><p></p></div><u>2 / 3</u></div><div class="f bck"></div></div>
+<div class="leaf pg"><div class="f frt" style="padding:0"><img src="war.jpg" alt="" style="object-position:50% 40%"><div><h2></h2><p></p></div><u>1 / 3</u></div><div class="f bck"></div></div>
+<div class="leaf cover"><div class="f frt"><img src="cover.jpg" alt=""><h1 data-en="Anantha Gita">అనంత గీత</h1><p data-en="The Bhagavad Gita, in easy words">సులభమైన మాటల్లో భగవద్గీత</p></div><div class="f bck"></div></div></div>
+<div class="ft"><button class="gold" id="bn"></button><button class="q" id="bx"></button></div></div>
+<script>if(location.hash.length>1)document.getElementById('book').hidden=true</script>
+<style>:root{--st:var(--safe-area-inset-top,env(safe-area-inset-top,0px));--sb:var(--safe-area-inset-bottom,env(safe-area-inset-bottom,0px))}#lang{padding-top:calc(5px + var(--st))!important;position:sticky;top:0;z-index:4;background:#123f49;color:#fff;display:flex;flex-wrap:wrap;justify-content:center;gap:2px 22px;padding:5px 10px;font-size:15px;font-weight:600}#lang div{display:flex;align-items:center;gap:8px}#lang span.s{display:flex;border:1.5px solid #6d9ea6;border-radius:10px;overflow:hidden}#lang button{min-height:38px;border-radius:0;padding:2px 9px;background:none;font-size:14px}#lang button[aria-pressed=true]{background:var(--gold);color:#33240c}@media(max-width:420px){#lang{gap:2px 10px;padding-inline:6px}#lang div{gap:5px}}</style>
+<div id="lang"><div><span data-en="Read">చదవడం</span><span class="s"><button data-rd="te">తెలుగు</button><button data-rd="en">Eng</button></span></div><div><span data-en="Listen">వినడం</span><span class="s"><button data-ls="te">తెలుగు</button><button data-ls="en">Eng</button></span></div></div>
+<main>
+<div id="home">
+<style>
+.hero{background:#123f49;color:#fff;position:relative;overflow:hidden;min-height:min(620px,84vh);display:flex;align-items:flex-end}
+.hero img{position:absolute;right:max(0px,calc(50% - 620px));top:0;height:100%;width:min(62%,640px);object-fit:cover;object-position:50% 22%;-webkit-mask:linear-gradient(90deg,#0000,#000 35%);mask:linear-gradient(90deg,#0000,#000 35%)}
+.hero::before{content:"";position:absolute;z-index:1;right:max(0px,calc(50% - 620px));top:0;width:min(62%,640px);height:100%;pointer-events:none;mix-blend-mode:screen;background:radial-gradient(closest-side at 50% 38%,#0000 38%,#f6cd7c4d 62%,#0000);animation:calm 9s ease-in-out infinite}@keyframes calm{50%{opacity:.35}}@media(max-width:640px){.hero::before{width:100%;right:0;height:500px}}.hero .in{z-index:2;animation:in 1.2s ease-out both}@keyframes in{from{opacity:0;translate:0 10px}}.hero .in{position:relative;width:100%;margin:0 auto}.hero h1{font-size:clamp(46px,9vw,84px);line-height:1.15}
+.hero p{max-width:19em;font-size:1.1em;margin:6px 0 20px}
+@media(max-width:640px){.hero{min-height:680px}.hero h1{font-size:42px;text-shadow:0 2px 14px #0b2329cc}.hero img{width:100%;right:0;height:500px;object-position:50% 12%;-webkit-mask:linear-gradient(#000 60%,#0003 84%,#0000);mask:linear-gradient(#000 60%,#0003 84%,#0000)}}
+</style>
+<section class="hero band"><img src="krishna.jpg" alt="నెమలి ఈకలు ధరించిన శ్రీకృష్ణుడు">
+<div class="in"><h1 data-en="Anantha Gita">అనంత గీత</h1><p style="font-size:1em;opacity:.9;margin:0 0 10px" data-en="Anantha means endless. It is also Krishna's name.">అనంత అంటే అంతం లేనిది. అది కృష్ణుడి పేరు కూడా.</p><p data-en="All 18 chapters of the Bhagavad Gita, in words we use every day.">భగవద్గీత 18 అధ్యాయాలు, మనం రోజూ మాట్లాడుకునే తెలుగులో.</p><div class="row"><a class="b gold" id="hear" href="#krishna" data-en="Listen to Krishna">కృష్ణుడి మాట వినండి</a><a class="b" id="go" href="#ch-1" style="border:1.5px solid #9fd8cf;color:#fff">మొదటి అధ్యాయం చదవండి</a></div></div></section>
+
+<style>.path{padding-bottom:clamp(20px,4vw,40px)}#path{list-style:none;margin:18px 0 0;padding:0;max-width:640px}#path li{position:relative}#path li:not(:last-child)::before{content:"";position:absolute;left:24px;top:50px;bottom:0;width:2px;background:var(--line)}#path li.ok:not(:last-child)::before{background:var(--mark)}
+#path a{display:grid;grid-template-columns:50px 1fr;gap:14px;padding:0 0 20px;color:inherit;text-decoration:none;align-items:center}#path b{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;font-size:20px;border:2px solid var(--line);background:var(--bg);color:var(--link)}#path .ok b{background:var(--mark);border-color:var(--mark);color:#33240c}#path .now b{background:var(--teal);border-color:var(--mark);color:#fff;box-shadow:0 0 0 6px color-mix(in srgb,var(--mark) 40%,#0000);animation:pulse 3.6s ease-in-out infinite}@keyframes pulse{50%{box-shadow:0 0 0 11px color-mix(in srgb,var(--mark) 16%,#0000)}}#path strong{display:block;line-height:1.4;font-size:1.1em}#path span{display:block;line-height:1.5;color:var(--soft)}
+#beads{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}#beads a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--line);color:var(--link);text-decoration:none;font-weight:600;font-size:16px}#beads a.ok{background:var(--mark);border-color:var(--mark);color:#33240c}</style>
+<section class="path band"><div class="in"><h2 data-en="Into the Gita, step by step">గీతలోకి ఒక్కో అడుగు</h2><ol id="path"></ol><div id="beads"></div></div></section>
+<style>.today{background:var(--dawn)}.today .slo{font-size:1.1em;margin:10px 0}.today .m{font-size:1.2em;font-weight:500;max-width:32em}.today .line,.today a.b.line{border-color:var(--link)}.today .row{margin-top:18px}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px 48px}</style>
+<section class="today band"><div class="in" id="today"></div></section>
+
+<style>.mood .row{margin:16px 0 0}.mood button[aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}
+#ans{background:var(--panel);border-radius:18px;padding:22px;margin-top:20px}#ans{scroll-margin-top:60px}#ans .slo{margin:14px 0 4px}#ans #mb{margin-bottom:14px}#ans i,#story i{font-style:normal;border-radius:5px;transition:background .12s}#ans i.on,#story i.on{background:var(--mark);color:#33240c;box-shadow:0 0 0 3px var(--mark)}#ans .row{margin-top:16px}.step{margin-top:14px;font-weight:600;color:var(--pink)}</style>
+<section class="mood band"><div class="in"><h2 data-en="How are you feeling today?">ఈ రోజు మీకు ఎలా ఉంది?</h2><p data-en="Pick one. Krishna will speak to you about it.">ఒకటి ఎంచుకోండి. దాని గురించి కృష్ణుడు మీతో మాట్లాడతాడు.</p><div class="row" id="moods"></div><div id="ans" aria-live="polite"></div></div></section>
+
+<style>.who{background:var(--panel)}#fcard{display:block;position:relative;border-radius:18px;overflow:hidden;margin:14px 0 6px;max-width:640px;color:#fff}#fcard img{display:block;width:100%}#fcard span{position:absolute;left:14px;bottom:14px;color:#33240c;background:var(--gold);border-radius:12px;padding:8px 18px;font-weight:700;font-size:1.1em}#who div{scroll-margin:70px 0 80px}dl{margin:18px 0 0}dt{font-weight:700;color:var(--link)}dd{margin:0 0 10px}</style>
+<section class="who band" id="story"><div class="in"><h2 data-en="Before the story begins">కథ మొదలయ్యే ముందు</h2><a id="fcard" href="#film"><img src="chariot.jpg" alt="తెల్ల గుర్రాల రథం మీద కృష్ణుడు, విల్లు పట్టుకున్న అర్జునుడు" style="aspect-ratio:6/5;object-fit:cover"><span data-en="Watch the story film">కథ సినిమా చూడండి</span></a><button class="gold" id="sb" style="margin:12px 0"></button><p id="w0" style="max-width:42em" data-en="Two sets of cousins fight over a kingdom. Efforts to make peace fail. Just as the war is about to start, Arjuna says he cannot do it. What Krishna tells him, right there on the chariot, is the Bhagavad Gita.">అన్నదమ్ముల పిల్లల మధ్య రాజ్యం కోసం గొడవ. శాంతి ప్రయత్నాలు ఫలించలేదు. యుద్ధం మొదలయ్యే నిమిషంలో అర్జునుడు "నా వల్ల కాదు" అంటాడు. అప్పుడు అతని రథం మీదే కృష్ణుడు చెప్పిన మాటలే భగవద్గీత.</p><p class="ref" id="se"></p><dl class="g2" id="who"></dl><a class="b line" href="#chapters" data-en="See the 18 chapters">18 అధ్యాయాలు చూడండి</a></div></section>
+</div>
+
+<div id="krishna" hidden>
+<style>.stage .pl{position:absolute;left:50%;bottom:18px;width:76px;translate:-50%}.on .pl{display:none}.stage{cursor:pointer;position:relative;height:min(56vh,640px);min-height:360px;overflow:hidden;background:linear-gradient(#024a4e,#0a6664 34%,#7f9080 56%,#c39c7c 74%,#e08a54)}.stage div{position:relative;height:100%;max-width:560px;margin:auto}.stage img,.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}.stage img{object-fit:cover;object-position:50% 30%}@media(min-width:640px){.stage div{-webkit-mask:linear-gradient(90deg,#0000,#000 9%,#000 91%,#0000);mask:linear-gradient(90deg,#0000,#000 9%,#000 91%,#0000)}}
+.say{background:var(--dawn);padding-block:18px 24px}.say .slo{font-size:1.2em;min-height:4.6em;text-align:center}.say .slo i,.say .m i{font-style:normal;border-radius:5px;transition:background .12s}.say i.on{background:var(--mark);color:#33240c;box-shadow:0 0 0 3px var(--mark)}.say .m{font-size:1.15em;font-weight:500;text-align:center;min-height:5em;margin-top:8px}.say .ref{text-align:center}
+.say .row{justify-content:center;margin-top:14px}.say .big{background:var(--teal);color:#fff;min-width:150px;font-size:1.1em}.say .ctl{flex-wrap:nowrap;margin:0 0 16px}.say .ctl .o{padding:6px 12px}.say .big{min-width:110px}.say .o{background:none;border:1.5px solid var(--link);color:var(--link)}</style>
+<h1 style="position:absolute;left:-999em" data-en="Listen to Krishna">కృష్ణుడి మాట</h1>
+<div class="stage" id="kstage"><div><img src="krishna.jpg" alt="నెమలి ఈకలు, బంతిపూల దండతో శ్రీకృష్ణుడు"><canvas id="kc" aria-hidden="true"></canvas></div><svg class="pl" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="38" fill="#1f5c68e0"/><path d="M32 24v32l26-16z" fill="#fff"/></svg></div>
+<section class="say band"><div class="read"><div class="row ctl"><button class="o" id="kp" data-en="Back">ముందుది</button><button class="big" id="kb">వినండి</button><button class="o" id="kn" data-en="Next">తర్వాతది</button></div>
+<audio id="voice" controls playsinline preload="auto" hidden style="width:100%;margin-bottom:14px"></audio><audio id="music" src="voice/music.mp3" loop playsinline preload="auto"></audio><p class="slo" id="ks"></p><p class="m" id="km"></p><p class="ref" id="kr"></p>
+<div class="row"><button class="o save" id="kt" aria-pressed="true">సంగీతం ఉంది</button><span id="ksv"></span></div></div></section>
+<section class="band"><div class="read"><h2 data-en="What would you tell Krishna?">కృష్ణుడితో ఏం చెప్పాలి?</h2><p data-en="Pick what is on your mind. He will say a sloka that fits.">మీ మనసులో ఉన్నది ఎంచుకోండి. దానికి సరిపోయే శ్లోకం చెప్తాడు.</p><div class="row" id="kq" style="margin-top:16px"></div><h2 style="margin-top:34px" data-en="Choose his voice">ఏ గొంతు బాగుంది?</h2><p data-en="Listen to the same sloka in three voices. The whole app uses Calm now.">ఒకే శ్లోకం మూడు గొంతుల్లో వినండి. ఇప్పుడు యాప్ అంతా ప్రశాంతం గొంతుతో ఉంది.</p><div class="row" style="margin-top:14px"><button class="line" data-alt="calm" data-en="Calm">ప్రశాంతం</button><button class="line" data-alt="soft" data-en="Soft">మృదువు</button><button class="line" data-alt="deep" data-en="Deep">గంభీరం</button></div><p class="ref" id="kv" style="margin-top:20px"></p></div></section>
+</div>
+
+<div id="film" hidden>
+<style>.fst{position:relative;height:min(60vh,680px);min-height:330px;background:#0c2226;cursor:pointer;overflow:hidden}.fr{position:relative;height:100%;max-width:calc(min(60vh,680px)*1.35);margin:auto;overflow:hidden;background:url(war.jpg) center/cover}.fr canvas,.fr video{position:absolute;top:0;left:0;width:100%;height:100%;display:block;visibility:hidden}.fr video{object-fit:cover;object-position:50% 60%;pointer-events:none}@media(min-width:700px){.fr video{object-position:50% 6%}}.fr.w #fc,.fr.k #fk,.fr.a #fa,.fr.b #fk,.fr.b #fa{visibility:visible}.fr.k,.fr.a,.fr.b,.fr.w{background:#0c2226}
+.fr.b #fa{width:60%;-webkit-mask:linear-gradient(90deg,#000 66%,#0000);mask:linear-gradient(90deg,#000 66%,#0000)}.fr.b #fk{left:auto;right:0;width:60%;z-index:-1}.fr{isolation:isolate}.fr::after{content:"";position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}.fr.cut::after{animation:cut .5s}@keyframes cut{0%{opacity:.75}100%{opacity:0}}
+.pl{position:absolute;left:50%;bottom:18px;width:76px;translate:-50%}.on .pl{display:none}
+#fw{font-weight:700;color:var(--pink);min-height:1.75em}#fs{font-size:1.25em;font-weight:500;min-height:5.2em}#fs i{font-style:normal;border-radius:5px}#fs i.on{background:var(--mark);color:#33240c;box-shadow:0 0 0 3px var(--mark)}.fb{height:6px;background:light-dark(#1f3a4022,#ffffff2b);border-radius:9px;margin-top:6px}.fb i{display:block;height:100%;border-radius:9px;background:var(--link);width:0}</style>
+<h1 style="position:absolute;left:-999em" data-en="Story film: Krishna and Arjuna">కథ సినిమా: కృష్ణుడు, అర్జునుడు</h1>
+<div class="fst" id="fst"><div class="fr" id="fr" role="img" aria-label="యుద్ధభూమిలో కృష్ణుడు, అర్జునుడు మాట్లాడుకుంటున్న కథ"><video id="fc" poster="war.jpg" muted playsinline loop disablepictureinpicture tabindex="-1" aria-hidden="true"></video><canvas id="fk"></canvas><canvas id="fa"></canvas></div><svg class="pl" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="38" fill="#1f5c68e0"/><path d="M32 24v32l26-16z" fill="#fff"/></svg></div>
+<section class="say band"><div class="read"><div class="row ctl"><button class="o" id="fp" data-en="Back">ముందుది</button><button class="big" id="fbn"></button><button class="o" id="fn" data-en="Next">తర్వాతది</button></div><div class="fb"><i id="fbar"></i></div><p id="fw" style="margin-top:12px"></p><p id="fs"></p><p class="ref" id="fe" style="text-align:left"></p><div class="row"><a class="b o" href="#home" data-en="Go home">హోమ్‌కి వెళ్లండి</a></div></div></section>
+</div>
+
+<div id="chapters" hidden>
+<style>.top{background:linear-gradient(165deg,#123f49,#1f5c68 60%,#4a7c84);color:#fff}.top p{color:#cdeae2}
+#q{width:100%;min-height:52px;border-radius:12px;border:2px solid var(--line);background:var(--bg);padding:8px 16px;font-size:18px}
+.bar{height:10px;border-radius:9px;background:#ffffff33;margin-top:14px;overflow:hidden}.bar i{display:block;height:100%;background:var(--gold)}
+.list a{display:grid;grid-template-columns:52px 1fr auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
+.list b{font:700 30px/1 "Baloo Tammudu 2",sans-serif;color:var(--link);text-align:center;padding-top:8px}.list strong{font-size:1.15em;line-height:1.4;display:block}.list span{display:block;line-height:1.55}.list em{font-style:normal;font-size:15px;font-weight:600;color:var(--pink)}mark{background:var(--gold);color:#33240c;border-radius:3px}</style>
+<header class="top band"><div class="in"><h1 style="font-size:clamp(32px,6vw,48px)" data-en="18 chapters">18 అధ్యాయాలు</h1><p id="prog"></p><div class="bar"><i id="pbar"></i></div></div></header>
+<section class="band"><div class="in"><label for="q" style="font-weight:600" data-en="Search">వెతకండి</label><input id="q" type="search" placeholder="ఉదా: కోపం, మనసు, 2.47" autocomplete="off"><div id="list" class="list"></div></div></section>
+</div>
+
+<div id="chapter" hidden>
+<style>.gist{font-size:1.15em;max-width:32em}.tools{position:sticky;top:calc(48px + var(--st));z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,18px)}.tools .read{display:flex;gap:8px;align-items:center}.tools a{margin-right:auto}.tools button,.tools a{padding:4px 14px}
+article{padding:26px 0;border-bottom:1px solid var(--line)}article h3{margin:2px 0 8px}
+.eg{background:var(--panel);border-radius:14px;padding:14px 18px;margin-top:14px}.eg b{color:var(--pink);display:block}
+details{margin-top:12px}summary{cursor:pointer;color:var(--link);font-weight:600;min-height:44px;display:flex;align-items:center;gap:8px}summary::before{content:"+";font-size:24px;width:18px}details[open] summary::before{content:"−"}
+.v{padding:12px 0;border-top:1px dashed var(--line)}.v .h{display:flex;justify-content:space-between;align-items:center}.v .line,.save{padding:4px 14px;font-size:16px}
+.v .m{margin-top:4px}.v i{font-style:normal;border-radius:5px;transition:background .12s}.v i.on{background:var(--mark);color:#33240c;box-shadow:0 0 0 3px var(--mark)}.v .h{flex-wrap:wrap;gap:8px}.v .h .row{gap:8px}.key{background:var(--dawn);border-radius:18px;padding:22px;margin:28px 0}.key p{font-size:1.2em;font-weight:600}</style>
+<header class="top band"><div class="read" id="chead"></div></header>
+<div class="tools"><div class="read"><a class="b line" href="#chapters" data-en="All">అన్నీ</a><button class="line" id="say" hidden>వినండి</button><button class="line" id="sm" aria-label="అక్షరాలు చిన్నవి చేయండి">అ−</button><button class="line" id="lg" aria-label="అక్షరాలు పెద్దవి చేయండి">అ+</button></div></div>
+<div class="band" style="padding-top:0"><div class="read" id="cbody"></div></div>
+</div>
+
+<div id="saved" hidden><header class="top band"><div class="read"><h1 style="font-size:clamp(32px,6vw,48px)" data-en="Saved slokas">దాచుకున్న శ్లోకాలు</h1><p data-en="These stay only on this phone.">ఇవి ఈ ఫోన్‌లో మాత్రమే ఉంటాయి.</p></div></header><div class="band"><div class="read" id="slist"></div></div></div>
+
+<div id="words" hidden><header class="top band"><div class="in"><h1 style="font-size:clamp(32px,6vw,48px)" data-en="Hard words, easy meanings">కష్టమైన పదాలు, సులభమైన అర్థాలు</h1></div></header><section class="band"><div class="in"><dl class="g2" id="wl" style="margin-top:0"></dl><p class="ref" style="margin-top:24px;max-width:46em" data-en="Each sloka here has a simple meaning, not a word for word translation. To go deeper, read a full commentary or ask someone who knows the Gita well. Some books leave out the first sloka of chapter 13, so the numbers there may differ by one.">ఇక్కడ ప్రతి శ్లోకానికి ఉన్నది సులభమైన భావం, పదం పదానికి అనువాదం కాదు. లోతుగా తెలుసుకోవాలంటే పూర్తి వ్యాఖ్యానం చదవండి లేదా తెలిసినవాళ్లను అడగండి. కొన్ని పుస్తకాల్లో 13వ అధ్యాయం మొదటి శ్లోకం ఉండదు, అందుకే అక్కడ నంబర్లు ఒకటి తేడాగా ఉండొచ్చు.</p></div></section></div>
+<style>#rights{border-top:1px solid var(--line);color:var(--soft);font-size:15px;line-height:1.7;padding-block:22px 30px}#rights p+p{margin-top:8px}#rights summary{font-size:15px}</style>
+<footer id="rights" class="band"><div class="in"><p style="font-weight:600">© 2026 <span data-en="Anantha Gita. All rights reserved.">అనంత గీత. అన్ని హక్కులు మావే.</span></p>
+<p data-en="The easy explanations, pictures, film, voice recordings and design in this app were made for Anantha Gita. Please do not copy or sell them without written permission. You are welcome to share a sloka or two with friends and family.">ఈ యాప్‌లోని సులభ అర్థాలు, బొమ్మలు, సినిమా, గొంతు రికార్డింగ్‌లు, డిజైన్ అనంత గీత కోసం తయారు చేసినవి. రాతపూర్వక అనుమతి లేకుండా వాటిని కాపీ చేయకండి, అమ్మకండి. ఒకటి రెండు శ్లోకాలు స్నేహితులతో, ఇంట్లో వాళ్లతో పంచుకోవచ్చు.</p>
+<p data-en="The Sanskrit slokas of the Bhagavad Gita are thousands of years old and belong to everyone.">భగవద్గీత సంస్కృత శ్లోకాలు వేల ఏళ్ల నాటివి. అవి అందరివీ.</p>
+<details><summary data-en="Tools used in this app">ఈ యాప్‌లో వాడిన టూల్స్</summary><p>Voices: AI4Bharat Indic-TTS (MIT License). Fonts: Anek Telugu, Baloo Tammudu 2 (SIL Open Font License).</p></details></div></footer>
+</main>
+<style>nav{position:fixed;inset:auto 0 0;z-index:3;background:light-dark(#fff,#0f2c34);box-shadow:0 -4px 20px #1230381f;display:flex;justify-content:center;padding-bottom:var(--sb)}nav a{flex:1;max-width:180px;min-height:62px;color:var(--soft);text-decoration:none;font-size:14px;font-weight:600;line-height:1.3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border-top:4px solid transparent}nav a[aria-current]{color:var(--link);border-color:var(--mark)}nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+#msg{position:fixed;left:50%;bottom:82px;translate:-50%;background:var(--ink);color:var(--bg);padding:8px 18px;border-radius:12px;z-index:4;font-size:16px}</style>
+<nav aria-label="ముఖ్య మెను">
+<a href="#home"><svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/></svg><span data-en="Home">హోమ్</span></a>
+<a href="#krishna"><svg viewBox="0 0 24 24"><path d="M4 20 20 4M8 13l3 3M11 10l3 3M14 7l3 3"/></svg><span data-en="Krishna">కృష్ణుడు</span></a>
+<a href="#chapters"><svg viewBox="0 0 24 24"><path d="M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zv14"/></svg><span data-en="Chapters">అధ్యాయాలు</span></a>
+<a href="#saved"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></svg><span data-en="Saved">దాచినవి</span></a>
+<a href="#words"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg><span data-en="Words">పదాలు</span></a></nav>
+<div id="msg" role="status" hidden></div>
+<script src="chapters.js"></script>
+<script src="en.js"></script>
+
+<script src="portrait.js"></script>
+<script>{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const get=(k,d)=>{try{return JSON.parse(localStorage.getItem('gita-'+k))??d}catch{return d}},put=(k,v)=>{try{localStorage.setItem('gita-'+k,JSON.stringify(v))}catch{}};
+let S={},Mn={},ready=false,failed=false,saved=get('saved',[]),done=get('done',[]),fs=get('fs',18),cur=0,mood='tension',timer;
+let rd=get('read','te'),ls=get('listen','te');const En={},Ro={};
+const t=(a,b)=>rd=='en'?b:a; // text in the reading language
+const chap=(n,l=rd)=>{const c=CH[n-1];if(l!='en')return c;const e=CHE[n-1];return{n,t:c.t,e:e[0],g:e[1],k:e[2],s:c.s.map((s,i)=>[s[0],s[1],...e[3][i]])}};
+const mean=(c,v,l=rd)=>(l=='en'?En:Mn)[c+'.'+v]||'';
+const md=m=>rd=='en'?[m[0],...MOODE[m[0]].slice(0,2),m[3],MOODE[m[0]][2]]:m;
+const paint=()=>{document.documentElement.lang=rd;document.querySelectorAll('[data-en]').forEach(e=>{e.dataset.te??=e.textContent;e.textContent=rd=='en'?e.dataset.en:e.dataset.te});document.querySelectorAll('[data-rd],[data-ls]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.rd?b.dataset.rd==rd:b.dataset.ls==ls));$('q').placeholder=t('ఉదా: కోపం, మనసు, 2.47','e.g. anger, mind, 2.47');$('w0').innerHTML=spans($('w0').textContent);$('who').innerHTML=(rd=='en'?WHOE:WHO).map((w,i)=>`<div id="w${i+1}"><dt>${spans(w[0])}</dt><dd>${spans(w[1])}</dd></div>`).join('');$('sb').textContent=t('కృష్ణుడి గొంతుతో కథ వినండి','Hear the story');$('wl').innerHTML=dl(rd=='en'?WORDSE:WORDS);$('kq').innerHTML=MOOD.map(m=>`<button class="line" data-k="${m[3].join('.')}">${md(m)[1]}</button>`).join('')};
+const keyOf=(c,v)=>KEY.find(k=>k[0]==c&&k[1]==v);
+const note=t=>{$('msg').textContent=t;$('msg').hidden=false;clearTimeout(timer);timer=setTimeout(()=>$('msg').hidden=true,2200)};
+const sl=(c,v)=>S[c+'.'+v]?esc((rd=='en'?Ro:S)[c+'.'+v]):failed?t('శ్లోకం తెరవలేకపోయాం. పేజీ మళ్లీ తెరవండి.','Could not load the sloka. Open the page again.'):t('శ్లోకం వస్తోంది...','Loading...');
+const sbtn=id=>`<button class="line save" data-save="${id}">${saved.includes(id)?t('దాచాను','Saved'):t('దాచుకోండి','Save')}</button>`;
+const ref=(c,v)=>`<div class="ref">${t('అధ్యాయం','Chapter')} ${c}, ${t('శ్లోకం','sloka')} ${v}</div>`;
+
+const D=new Date(),day=Math.floor(Date.UTC(D.getFullYear(),D.getMonth(),D.getDate())/864e5),T=KEY[day%KEY.length];
+const drawHome=()=>{drawPath();
+ $('today').innerHTML=`<h2>${t('ఈ రోజు శ్లోకం','Sloka of the day')}</h2><p class="slo">${sl(T[0],T[1])}</p><p class="m">${esc(mean(T[0],T[1])||(rd=='en'?'':T[2]))}</p>${ref(T[0],T[1])}<div class="row">${sbtn(T[0]+'.'+T[1])}<button class="line save" data-copy="${T[0]}.${T[1]}">${window.gitaShare?t('పంచుకోండి','Share'):t('కాపీ చేయండి','Copy')}</button><a class="b line save" href="#ch-${T[0]}">${t('అధ్యాయం చదవండి','Read the chapter')}</a></div>`;
+ $('moods').innerHTML=MOOD.map(m=>`<button class="line" data-mood="${m[0]}" aria-pressed="${m[0]==mood}">${md(m)[1]}</button>`).join('');
+ const m=md(MOOD.find(x=>x[0]==mood)),[c,v]=m[3];
+ const x=(rd=='en'?Ro:S)[c+'.'+v];
+ $('ans').innerHTML=`<button class="gold" id="mb">${busy?t('ఆపండి','Stop'):t('కృష్ణుడి గొంతుతో వినండి','Hear it from Krishna')}</button><p id="m1">${spans(m[2])}</p><p class="slo" id="m2">${x?spans(x):sl(c,v)}</p><p id="m3">${spans(mean(c,v))}</p>${ref(c,v)}<p class="step" id="m4">${spans(t('ఇప్పుడు ఒక చిన్న పని','One small thing to do now')+': '+m[4])}</p><p class="ref" id="me"></p><div class="row">${sbtn(c+'.'+v)}<a class="b line save" href="#ch-${c}">${t('అధ్యాయం చదవండి','Read the chapter')}</a></div>`;$('mb').onclick=mplay;prep('m-'+mood+'-'+ls).catch(()=>{});
+ const l=get('last',0),n=l&&!done.includes(l)?l:(CH.find(x=>!done.includes(x.n))||CH[0]).n;
+ $('go').href='#ch-'+n;$('go').textContent=l||done.length?t(`అధ్యాయం ${n} చదవండి`,`Read chapter ${n}`):t('మొదటి అధ్యాయం చదవండి','Read the first chapter')};
+// the path: five first steps, then the eighteen chapters
+let steps=get('steps',[]);const step=k=>{if(!steps.includes(k)){steps=[...steps,k];put('steps',steps);if(!$('home').hidden)drawPath()}};
+const drawPath=()=>{const ch=CH.find(x=>!done.includes(x.n))||CH[0],P=[['book','#book',t('గీతను తెరవండి','Open the Gita'),t('మూడు పేజీలు, ఒక్క నిమిషం','Three pages, one minute')],['film','#film',t('కథ చూడండి','Watch the story'),t('అర్జునుడు ఎందుకు ఆగిపోయాడు?','Why did Arjuna stop?')],['krishna','#krishna',t('కృష్ణుడి మాట వినండి','Listen to Krishna'),t('ఒక శ్లోకం, దాని అర్థం','One sloka and its meaning')],['mood','#mood',t('మీ మనసులో ఏముంది?','What is on your mind?'),t('మీ బాధకు కృష్ణుడి జవాబు','Krishna answers what you feel')],['ch','#ch-'+ch.n,t(`అధ్యాయం ${ch.n} చదవండి`,`Read chapter ${ch.n}`),chap(ch.n).e]];
+ const ok=k=>k=='ch'?done.length>0:steps.includes(k),now=P.findIndex(x=>!ok(x[0]));
+ $('path').innerHTML=P.map((x,i)=>`<li class="${ok(x[0])?'ok':i==now?'now':''}"><a href="${x[1]}"${i==now?' aria-current="step"':''}><b>${ok(x[0])?'✓':i+1}</b><div><strong>${x[2]}</strong><span>${x[3]}</span></div></a></li>`).join('');
+ $('beads').innerHTML=now<0||done.length?CH.map(x=>`<a href="#ch-${x.n}"${done.includes(x.n)?' class="ok"':''} aria-label="${t('అధ్యాయం','Chapter')} ${x.n}">${x.n}</a>`).join(''):''};
+$('path').onclick=e=>{const a=e.target.closest('a');if(!a)return;if(a.hash=='#book'){e.preventDefault();bshow()}else if(a.hash=='#mood'){e.preventDefault();$('moods').parentElement.scrollIntoView({behavior:'smooth',block:'start'})}};
+const dl=a=>a.map(w=>`<div><dt>${w[0]}</dt><dd>${w[1]}</dd></div>`).join('');
+
+const hit=(t,q)=>{const i=t.toLowerCase().indexOf(q);if(i<0)return'';const a=Math.max(0,i-50);return(a?'...':'')+esc(t.slice(a,i))+'<mark>'+esc(t.slice(i,i+q.length))+'</mark>'+esc(t.slice(i+q.length,i+q.length+70))+'...'};
+const drawList=()=>{
+ $('prog').textContent=done.length?t(`${done.length} చదివారు, ${18-done.length} మిగిలాయి`,`${done.length} read, ${18-done.length} left`):t('ఒక్కో అధ్యాయం చదవడానికి కొన్ని నిమిషాలు చాలు','Each chapter takes just a few minutes');$('pbar').style.width=done.length/18*100+'%';
+ const q=$('q').value.trim().toLowerCase(),vm=q.match(/^(\d+)[.:](\d+)$/);let h='';
+ if(!q)h=CH.map(x=>chap(x.n)).map(c=>`<a href="#ch-${c.n}"><b>${c.n}</b><div><strong>${c.e}</strong><span>${c.g}</span></div><em>${done.includes(c.n)?t('చదివారు','Read'):''}</em></a>`).join('');
+ else if(vm){const c=CH[vm[1]-1]&&chap(+vm[1]),i=c?c.s.findIndex(s=>+vm[2]>=s[0]&&+vm[2]<=s[1]):-1;if(i>=0)h=`<a href="#ch-${c.n}" data-sec="${i}"><b>${c.n}</b><div><strong>${c.s[i][2]}</strong><span class="slo">${sl(c.n,+vm[2])}</span></div></a>`}
+ else for(const x of CH){const c=chap(x.n);c.s.forEach((s,i)=>{const x=hit(s[3],q)||(s[4]&&hit(s[4],q))||hit(s[2],q);let y=x;if(!y)for(let v=s[0];v<=s[1]&&!y;v++)y=hit(mean(c.n,v),q)||hit((rd=='en'?Ro:S)[c.n+'.'+v]||'',q);if(y)h+=`<a href="#ch-${c.n}" data-sec="${i}"><b>${c.n}</b><div><strong>${s[2]}</strong><span>${y}</span></div></a>`})}
+ $('list').innerHTML=h||'<p style="padding:20px 0">'+t('ఏమీ దొరకలేదు. చిన్న మాటతో వెతకండి, ఉదాహరణకు "భయం" లేదా "శాంతి".','Nothing found. Try a short word, such as "fear" or "peace".')+'</p>'};
+
+// slokas with a recorded voice: the key ones, and every sloka of the chapters listed here (their timings load with the chapter)
+const VOICED=[2],hasV=(c,v)=>VOICED.includes(c)||KL.some(k=>k[0]==c&&k[1]==v),lbl=()=>t('వినండి','Listen');
+const verse=(c,v)=>{const k=mean(c,v),x=(rd=='en'?Ro:S)[c+'.'+v],h=x&&hasV(c,v);return`<div class="v" id="v${c}-${v}"><div class="h"><span class="ref">${t('శ్లోకం','Sloka')} ${c}.${v}</span><span class="row">${h?`<button class="gold save" data-say="${c}-${v}">${lbl()}</button>`:''}${sbtn(c+'.'+v)}</span></div><p class="slo">${h?spans(x):sl(c,v)}</p>${k?`<p class="m">${h?spans(k):esc(k)}</p>`:''}</div>`};
+const drawCh=n=>{if(VOICED.includes(n))vmore(n).catch(()=>{});const c=chap(n);cur=n;put('last',n);
+ $('chead').innerHTML=`<p>${t(`అధ్యాయం ${n}, ${c.t}`,`Chapter ${n}`)}</p><h1 style="font-size:clamp(32px,6vw,48px)">${c.e}</h1><p class="gist" style="color:#fff">${c.g}</p>`;
+ $('cbody').innerHTML=c.s.map((s,i)=>`<article id="s${i}"><span class="ref">${t(`శ్లోకాలు ${s[0]} నుంచి ${s[1]}`,`Slokas ${s[0]} to ${s[1]}`)}</span><h3>${s[2]}</h3><p>${esc(s[3])}</p>${s[4]?`<div class="eg"><b>${t('మన రోజుల్లో','Today')}</b>${esc(s[4])}</div>`:''}<details data-r="${s[0]}-${s[1]}"><summary>${t('శ్లోకాలు, ఒక్కోదాని అర్థం చూడండి','See each sloka and its meaning')}</summary><div></div></details></article>`).join('')+`<div class="key"><h3>${t('గుర్తుంచుకోండి','Remember')}</h3><p>${c.k}</p></div><div class="row"><button class="line" data-done="${n}">${done.includes(n)?t('చదివారు (మళ్లీ మార్చండి)','Read (tap to undo)'):t('చదవడం అయింది','I finished reading')}</button>${n<18?`<a class="b gold" href="#ch-${n+1}">${t('తర్వాతది','Next')}: ${chap(n+1).e}</a>`:`<a class="b gold" href="#chapters">${t('అన్ని అధ్యాయాలు','All chapters')}</a>`}</div>`};
+document.addEventListener('toggle',e=>{const d=e.target;if(d.matches?.('details[data-r]')&&d.open){const[a,b]=d.dataset.r.split('-').map(Number);d.lastElementChild.innerHTML=Array.from({length:b-a+1},(_,i)=>verse(cur,a+i)).join('')}},true);
+
+const drawSaved=()=>$('slist').innerHTML=saved.length?saved.map(id=>{const[c,v]=id.split('.').map(Number);return verse(c,v)+`<a class="b line save" href="#ch-${c}">${t(`అధ్యాయం ${c} తెరవండి`,`Open chapter ${c}`)}</a>`}).join(''):`<p>${t('ఇంకా ఏమీ దాచలేదు. నచ్చిన శ్లోకం పక్కన ఉన్న "దాచుకోండి" నొక్కితే ఇక్కడ కనిపిస్తుంది.','Nothing saved yet. Tap "Save" next to a sloka you like and it will show up here.')}</p><p style="margin-top:16px"><a class="b gold" href="#chapters">${t('అధ్యాయాలు చూడండి','See the chapters')}</a></p>`;
+
+// read a chapter aloud in the listening language, only where the device has a voice for it
+const sp=window.speechSynthesis;let voice=null,talking=false;
+const vfind=l=>{try{const a=sp?.getVoices()||[],f=x=>a.find(v=>v.lang.toLowerCase().replace('_','-').startsWith(x));return(l=='en'?f('en-in')||f('en-gb')||f('en'):f(l))||null}catch{return null}};
+const findV=()=>{try{voice=vfind(ls)}catch{}$('say').hidden=!voice};
+const stop=()=>{talking=false;try{sp?.cancel()}catch{}$('say').textContent=t('వినండి','Listen')};
+findV();try{sp?.addEventListener('voiceschanged',findV)}catch{}
+$('say').onclick=()=>{if(talking)return stop();const c=chap(cur,ls),P=[c.e+'. '+c.g,...c.s.flatMap(s=>[s[2]+'.',...s[3].match(/[^.?!]+[.?!"]*/g),...(s[4]?[ls=='en'?'Today.':'మన రోజుల్లో.',s[4]]:[])]),c.k];talking=true;$('say').textContent=t('ఆపండి','Stop');
+ P.forEach((t,i)=>{const u=new SpeechSynthesisUtterance(t);u.voice=voice;u.lang=voice.lang;u.rate=.92;if(i==P.length-1)u.onend=stop;sp.speak(u)})};
+
+// Krishna: chants a sloka, then says its meaning. Lips follow the vowels of each syllable.
+let K=null,kload=null,run=0,busy=false,ki=0,music=get('music',true);
+const KL=KEY.filter(k=>!(k[0]==18&&k[1]==78)),wait=ms=>new Promise(r=>setTimeout(r,ms));
+const isW=w=>/\S/.test(w)&&!/^[।॥]+$/.test(w),spans=x=>x.split(/(\s+)/).map(w=>isW(w)?`<i>${esc(w)}</i>`:esc(w)).join('');
+const drawK=()=>{const[c,v]=KL[ki],x=(rd=='en'?Ro:S)[c+'.'+v];$('ks').innerHTML=x?spans(x):sl(c,v);$('km').innerHTML=spans(mean(c,v));prep(c+'-'+v).catch(()=>{});$('kr').textContent=`${t('అధ్యాయం','Chapter')} ${c}, ${t('శ్లోకం','sloka')} ${v}`;$('ksv').innerHTML=sbtn(c+'.'+v).replace('class="line','class="o');$('kt').textContent=music?t('సంగీతం ఉంది','Music on'):t('సంగీతం లేదు','Music off');$('kt').setAttribute('aria-pressed',music)};
+const tone=t=>t.length?[...t].map(ch=>{const k=ch.charCodeAt(0);return k>=0xc00&&k<=0xc7f?String.fromCharCode(k-0x300):ch}).join('').replace(/॥/g,'.'):t;
+const syl=t=>/[a-z]/i.test(t)?[...t.matchAll(/[^aeiouy\s,.:?!]*[aeiouy]+|[,.:?!]/gi)].map(m=>{const s=m[0],p=/[,.:?!]/.test(s),w=/[ou]/i.test(s);return{at:m.index,d:p?1.8:1,o:p?0:w?.5:/a/i.test(s)?.95:.5,r:w?.8:0,lip:/^[pbmfv]/i.test(s)}}):[...t.matchAll(/(?:[క-హ]్)*[క-హ][ా-ౌ]?[ంఃఁ]?|[అ-ఔ][ంః]?|[,.।॥:?!]/g)].map(m=>{const s=m[0],p=/[,.।॥:?!]/.test(s),w=/[ుూొోౌఉఊఒఓఔ]/.test(s),i=/[ిీెేఇఈఎఏైఐ]/.test(s),L=/[ాీూేోౌైఆఈఊఏఓ]/.test(s);return{at:m.index,d:p?(/,/.test(s)?1.3:2.6):L?1.7:1.05,o:p?0:w?.42:i?.45:/ా|ఆ/.test(s)?1:.68,r:w?1:0,lip:/^[పఫబభమ]/.test(s)}});
+const kstop=()=>{run++;fhalt();sink=null;document.querySelectorAll('.v.now').forEach(x=>{x.classList.remove('now');x.querySelector('[data-say]').textContent=lbl()});try{el.pause()}catch{}if(busy){try{sp?.cancel()}catch{}}busy=false;$('krishna').classList.remove('on');K?.talking(false);K?.mouth(0,0);au.hush();$('kb').textContent=t('వినండి','Listen');if($('mb'))$('mb').textContent=t('కృష్ణుడి గొంతుతో వినండి','Hear it from Krishna');$('sb').textContent=t('కృష్ణుడి గొంతుతో కథ వినండి','Hear the story');document.querySelectorAll('.say i.on,#ans i.on,#story i.on,#book i.on,.v i.on').forEach(x=>x.classList.remove('on'))};
+const utter=(box,text,mode,my,mixed)=>new Promise(res=>{ // mode: {voice, map} or null for silent
+ const sy=syl(text),tot=sy.reduce((a,x)=>a+x.d,0),per=mode?.slow?.185:mode?.15:.17,el=[...box.querySelectorAll('i')],ws=[...text.matchAll(/\S+/g)].filter(m=>isW(m[0])).map(m=>m.index),same=ws.length==el.length&&!mixed;let pos=0,rate=1/(per),last=performance.now(),ended=false,started=!mode,on=null,tm;
+ const fin=()=>{if(ended)return;ended=true;clearInterval(tm);K?.mouth(0,0);on?.classList.remove('on');res()};
+ const mark=at=>{let n=null;if(same)ws.forEach((a,i)=>{if(a<=at)n=el[i]});if(n!=on){on?.classList.remove('on');n?.classList.add('on');on=n}};
+ if(mode){const u=new SpeechSynthesisUtterance(mode.map?mode.map(text):text);u.voice=mode.voice;u.lang=mode.voice.lang;u.rate=mode.slow?.72:.92;u.pitch=1.02;u.onstart=()=>{started=true;last=performance.now()};u.onend=fin;u.onerror=()=>{if(!started){mode=null;started=true;last=performance.now()}else fin()};
+  u.onboundary=e=>{let a=0;for(const x of sy){if(x.at>=e.charIndex)break;a+=x.d}pos=a};sp.speak(u);setTimeout(()=>{if(!started&&!ended){try{sp.cancel()}catch{}mode=null;started=true;last=performance.now()}},3500);setTimeout(fin,tot*per*3000+9000)}
+ tm=setInterval(()=>{if(my!=run)return fin();const now=performance.now();if(!started){last=now;return}pos+=(now-last)/1000*rate;last=now;let a=0,x=null;for(const s of sy){if(a+s.d>pos){x=s;break}a+=s.d}
+  if(!x){K?.mouth(0,0);if(!mode)fin();return}const f=(pos-a)/x.d;K?.mouth(x.lip&&f<.3?0:.72*x.o*Math.sin(Math.min(1,f*1.05)*Math.PI*.86+.25),x.r);mark(x.at)},40)});
+const kplay=async(e,alt)=>{if(busy)return kstop();stop();
+ const[c,v]=KL[ki],k=alt||c+'-'+v,a=k+'-s',b=k+'-'+(alt?'te':ls),my=++run,file='voice/'+k+'.mp3',now=urls[a];let p=begin(now||file); // starts inside the tap: the sloka is first in the file, so nothing waits
+ busy=true;el.hidden=true;$('kb').textContent=t('ఆపండి','Stop');$('krishna').classList.add('on');if(music)au.play();K?.talking(true);
+ try{const T=timing();if(!now)p=p.catch(async()=>{await prep(k);if(my==run)await begin(urls[a])});const q=await T;if(!S[c+'.'+v]||!$('ks').querySelector('i'))drawK();await p;if(my!=run)return;
+  await follow(q[a],$('ks'),my);if(my!=run)return;el.pause();await prep(k);await wait(250);if(my!=run)return;await begin(urls[b]);await follow(q[b],$('km'),my,b.slice(-2)!=rd)}
+ catch(e){if(my!=run)return;kstop();el.src=urls[a]||file;el.hidden=false;$('kv').textContent=t('గొంతు మొదలవలేదు. పైన కనిపించే ప్లే బటన్ నొక్కండి. కారణం: ','The voice did not start. Press the play button above. Reason: ')+(e.name+' '+e.message).slice(0,90);return}
+ if(my==run){kstop();step('krishna');if(!alt){const n=KL[(ki+1)%KL.length];prep(n[0]+'-'+n[1]).catch(()=>{})}}};
+// a feeling, spoken in four parts: advice, sloka, its meaning, one small thing to do
+const mplay=async()=>{if(busy){const mine=$('mb').textContent==t('ఆపండి','Stop');kstop();if(mine)return}stop();
+ const[c,v]=MOOD.find(x=>x[0]==mood)[3],k=c+'-'+v,l=ls,f='m-'+mood+'-'+l,file='voice/'+f+'.mp3',my=++run,now=urls[f+'-a'];let p=begin(now||file); // starts inside the tap
+ busy=true;$('mb').textContent=t('ఆపండి','Stop');$('me').textContent='';if(music)au.play();const next=prep(k);next.catch(()=>{});
+ try{if(!now)p=p.catch(async()=>{await prep(f);if(my==run)await begin(urls[f+'-a'])});const q=await timing();await p;if(my!=run)return;await follow(q[f+'-a'],$('m1'),my,l!=rd);if(my!=run)return;el.pause();await next;await prep(f);
+  for(const[n,b,mix]of[[k+'-s','m2',0],[k+'-'+l,'m3',l!=rd],[f+'-p','m4',l!=rd]]){await wait(350);if(my!=run)return;await begin(urls[n]);await follow(q[n],$(b),my,mix);if(my!=run)return}}
+ catch(e){if(my!=run)return;kstop();$('me').textContent=t('గొంతు మొదలవలేదు. మళ్లీ నొక్కండి. కారణం: ','The voice did not start. Tap again. Reason: ')+(e.name+' '+e.message).slice(0,90);return}
+ if(my==run){kstop();step('mood')}};
+// the story, then the people in it, one after another
+const splay=async()=>{if(busy){const mine=$('sb').textContent==t('ఆపండి','Stop');kstop();if(mine)return}stop();const l=ls,f='story-'+l,my=++run,now=urls[f+'-0'];let p=begin(now||'voice/'+f+'.mp3');
+ busy=true;$('sb').textContent=t('ఆపండి','Stop');$('se').textContent='';if(music)au.play();
+ try{if(!now)p=p.catch(async()=>{await prep(f);if(my==run)await begin(urls[f+'-0'])});const q=await timing();await p;if(my!=run)return;await follow(q[f+'-0'],$('w0'),my,l!=rd);if(my!=run)return;el.pause();await prep(f);
+  for(let i=1;i<7;i++){await wait(250);if(my!=run)return;const b=$('w'+i);b.scrollIntoView({behavior:'smooth',block:'nearest'});await begin(urls[f+'-'+i]);await follow(q[f+'-'+i],b,my,l!=rd);if(my!=run)return}}
+ catch(e){if(my!=run)return;kstop();$('se').textContent=t('గొంతు మొదలవలేదు. మళ్లీ నొక్కండి. కారణం: ','The voice did not start. Tap again. Reason: ')+(e.name+' '+e.message).slice(0,90);return}
+ if(my==run)kstop()};
+$('sb').onclick=splay;
+// a sloka on a chapter page: chant, meaning, then on to the next one in the open part
+let vid='';const vplay=async(id,next)=>{if(busy){const mine=vid==id&&!next;kstop();if(mine)return}stop();vid=id;const[c,v]=id.split('-').map(Number),my=++run,l=ls,box=$('v'+id),now=urls[id+'-s'],b=box.querySelector('[data-say]');let p=begin(now||'voice/'+id+'.mp3'); // starts inside the tap
+ busy=true;sink={mouth(){}};b.textContent=t('ఆపండి','Stop');box.classList.add('now');if(music)au.play();if(next)box.scrollIntoView({behavior:'smooth',block:'center'});
+ const s=box.querySelector('.slo'),m=box.querySelector('.m');s.id='x'+id;m.id='y'+id;
+ try{if(!now)p=p.catch(async()=>{await prep(id);if(my==run)await begin(urls[id+'-s'])});const q=await(VOICED.includes(c)?vmore(c):timing());await p;if(my!=run)return;await follow(q[id+'-s'],s,my);if(my!=run)return;el.pause();await prep(id);await wait(300);if(my!=run)return;await begin(urls[id+'-'+l]);await follow(q[id+'-'+l],m,my,l!=rd)}
+ catch(e){if(my!=run)return;kstop();note(t('గొంతు మొదలవలేదు. మళ్లీ నొక్కండి.','The voice did not start. Tap again.'));return}
+ if(my!=run)return;await wait(700);if(my!=run)return;const n=box.nextElementSibling?.querySelector('[data-say]');n?vplay(n.dataset.say,true):kstop()};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b)vplay(b.dataset.say)});
+// the 3D film: one picture shot per spoken line. n storyteller, a Arjuna, k Krishna
+const FILM=[["n","కురుక్షేత్రం. రెండు పెద్ద సైన్యాలు ఎదురెదురుగా నిలబడ్డాయి. యుద్ధం మొదలవబోతోంది.","Kurukshetra. Two great armies stand face to face. The war is about to begin."],["a","కృష్ణా, నా రథాన్ని రెండు సైన్యాల మధ్య ఆపు. నేను ఎవరితో పోరాడాలో చూడాలి.","Krishna, stop my chariot between the two armies. I want to see who I must fight."],["n","అక్కడ అర్జునుడికి శత్రువులు కనిపించలేదు. తన తాత భీష్ముడు, గురువు ద్రోణుడు కనిపించారు.","Arjuna did not see enemies there. He saw his grandfather Bhishma and his teacher Drona."],["a","వీళ్లందరూ నా వాళ్లే. నా చేతులు వణుకుతున్నాయి. నేను యుద్ధం చేయలేను, కృష్ణా.","These are all my own people. My hands are shaking. I cannot fight, Krishna."],["k","అర్జునా, ఈ భయం నీకు సరిపోదు. ధైర్యం తెచ్చుకో.","Arjuna, this fear does not suit you. Take courage."],["a","నాకు ఏది సరైనదో తెలియట్లేదు. నేను నీ శిష్యుడిని. నాకు దారి చూపించు.","I do not know what is right. I am your student. Show me the way."],["k","శరీరం మారుతుంది, పాత బట్టలు మార్చుకున్నట్టు. లోపల ఉన్న ఆత్మకు చావు లేదు.","The body changes, like changing old clothes. The soul inside never dies."],["k","నీ పని నువ్వు చేయి. ఫలితం గురించి భయపడకు.","Do your work. Do not be afraid of the result."],["k","నేను చెప్పాల్సింది చెప్పాను. ఇప్పుడు బాగా ఆలోచించి, నిర్ణయం నువ్వే తీసుకో.","I have said what I had to say. Now think well, and decide for yourself."],["a","నా గందరగోళం పోయింది, కృష్ణా. నువ్వు చెప్పినట్టు చేస్తాను.","My confusion is gone, Krishna. I will do as you say."],["n","యుద్ధభూమిలో కృష్ణుడు చెప్పిన ఈ మాటలే భగవద్గీత.","These words, spoken by Krishna on the battlefield, are the Bhagavad Gita."]],FN={n:['కథ','Story'],a:['అర్జునుడు','Arjuna'],k:['కృష్ణుడు','Krishna']};
+// SHOT: for each line, [seconds share, view, set-up]. Views: w battlefield, k Krishna, a Arjuna, b both
+// real war footage: [at,'w',css start,css end,start second,speed]
+const War=v=>{v.muted=true;let on=false,sp=1,an=null;const go=()=>{if(!v.src)return;v.playbackRate=sp;v.play()?.catch(()=>{})};return{cut(a,b,at,s,len){sp=s;try{v.currentTime=at}catch{}an?.cancel();an=v.animate?.([{transform:a},{transform:b}],{duration:len*1000,fill:'both'});if(on)go()},live:()=>on,pause(){on=false;v.pause()},resume(){on=true;go()}}};
+const WA=['scale(1.05)','scale(1)'],WM=['scale(1.25) translate(2%,9%)','scale(1.35) translate(3%,11%)'];
+const SHOT=[[[0,'w','scale(1.08)','scale(1)',4.82,1],[.62,'w',...WA,0,1]],[[0,'b',1,1.06]],[[0,'w',...WM,.6,1],[.5,'a',1.12,1.32]],[[0,'a',1.0,1.22]],[[0,'b',1,1.07],[.55,'k',1.05,1.14]],[[0,'a',1.15,1.05],[.62,'b',1.04,1.08]],[[0,'k',1,1.2]],[[0,'b',1.08,1.0]],[[0,'k',1.2,1.42]],[[0,'b',1,1.05],[.35,'a',1.05,1.25]],[[0,'w','scale(1.3) translateY(-9%)','scale(1)',4.82,.75]]];
+let film=null,fload=null,fi=0,fend=false;
+const Film=async()=>{const W=War($('fc'));if(!$('fc').src)fetch('war.mp4').then(r=>r.ok?r.blob():Promise.reject()).then(b=>{$('fc').src=URL.createObjectURL(b);if(W.live())W.resume()}).catch(()=>{});const[k,a]=await Promise.all([Portrait($('fk'),'krishna.jpg',FACES.krishna),Portrait($('fa'),'arjuna.jpg',FACES.arjuna)]);k.pause();a.pause();
+ let tm=[],view='',line=0,on=true;const show=(v)=>{view=v;const c=$('fr');c.className='fr '+v;void c.offsetWidth;c.classList.add('cut');if(on){W[v=='w'?'resume':'pause']();k['kb'.includes(v)?'resume':'pause']();a['ab'.includes(v)?'resume':'pause']()}};
+ const clear=()=>{tm.forEach(clearTimeout);tm=[]};
+ return{shot(i,d){clear();line=i;a.mood(i<6?0:i<9?.5:1,i<8?0:i==8?.4:1);k.mood(0,i>7?.35:0);
+   for(const[at,v,z0,z1,s0,sp]of SHOT[i])tm.push(setTimeout(()=>{const len=d*(1-at)+1;show(v);if(v=='w')W.cut(z0,z1,s0,sp,len);a.pan(v=='b'?95:0);k.pan(v=='b'?-95:0);if(v=='b'){a.look(1);k.look(-1)}else{a.look(i==2?.7:v=='a'?.25:0);k.look(v=='k'?-.15:0)}if(v!='w'){a.zoom(z0,z1,len);k.zoom(z0,z1,len);a.snap();k.snap()}},at*d*1000))},
+  play(v){if(!v){clear();W.pause()}else if(view=='w')W.resume()},mouth(w,x,y){for(const[n,p]of[['k',k],['a',a]])if(w==n){p.talking(true);p.mouth(x,y)}else{p.talking(false)}},
+  pause(){on=false;W.pause();k.pause();a.pause()},resume(){on=true;if(view)show(view)}}};
+const fdraw=()=>{const[w,a,b]=FILM[fi];$('fw').textContent=t(...FN[w]);$('fs').innerHTML=spans(t(a,b));$('fbar').style.width=(fend?1:fi/FILM.length)*100+'%';$('fbn').textContent=$('film').classList.contains('on')?t('ఆపండి','Stop'):fend?t('మళ్లీ చూడండి','Watch again'):t('చూడండి','Play')};
+const fhalt=()=>{sink=null;film?.play(false);film?.mouth('',0,0);if($('film').classList.contains('on')){$('film').classList.remove('on');fdraw()}};
+const openF=()=>{fdraw();prep('film-'+ls).catch(()=>{});if(film){film.resume();return fload}return fload??=Film().then(f=>{film=f;film.shot(fi,8);if($('film').hidden)film.pause()}).catch(e=>{fload=null;$('fe').textContent=t('బొమ్మలు ఈ ఫోన్‌లో తెరవలేకపోయాం. కథ వినొచ్చు.','Could not open the pictures on this phone. You can still listen.')})};
+const fplay=async()=>{if($('film').classList.contains('on'))return kstop();kstop();stop();if(fend){fend=false;fi=0}const l=ls,f='film-'+l,my=++run;let p=begin(film&&urls[f+'-'+fi]||hush0),first=!!(film&&urls[f+'-'+fi]); // starts inside the tap
+ busy=true;$('film').classList.add('on');$('fe').textContent='';if(music)au.play();fdraw();
+ try{const[q]=await Promise.all([prep(f),openF()]);
+  for(;fi<FILM.length;fi++){if(my!=run)return;const n=f+'-'+fi,w=FILM[fi][0];fdraw();film?.shot(fi,q[n].d);film?.play(true);film?.mouth(w=='n'?'':w,0,0);sink={mouth:(a,b)=>film?.mouth(w=='n'?'':w,a,b)};if(first)first=false;else p=begin(urls[n]);await p;if(my!=run)return;await follow(q[n],$('fs'),my,l!=rd);if(my!=run)return;await wait(450)}
+  if(my!=run)return;fend=true;step('film');fi=FILM.length-1;kstop();fdraw()}
+ catch(e){if(my!=run)return;kstop();$('fe').textContent=t('గొంతు మొదలవలేదు. మళ్లీ నొక్కండి. కారణం: ','The voice did not start. Tap again. Reason: ')+(e.name+' '+e.message).slice(0,90)}};
+const fgo=d=>{const on=$('film').classList.contains('on');kstop();fend=false;fi=Math.max(0,Math.min(FILM.length-1,fi+d));film?.shot(fi,8);fdraw();if(on)fplay()};
+$('fbn').onclick=$('fst').onclick=fplay;$('fp').onclick=()=>fgo(-1);$('fn').onclick=()=>fgo(1);
+$('kstage').onclick=()=>kplay();
+document.querySelectorAll('[data-alt]').forEach(b=>b.onclick=()=>{const d=b.dataset.alt;kstop();ki=0;drawK();scrollTo({top:0,behavior:'smooth'});kplay(null,d=='calm'?'':d)});
+let keep=false;$('hear').onclick=e=>{e.preventDefault();keep=true;location.hash='krishna';if(!busy)kplay()}; // one tap from the home screen
+const kgo=i=>{kstop();ki=(i+KL.length)%KL.length;drawK()};
+$('kb').onclick=kplay;$('kp').onclick=()=>kgo(ki-1);$('kn').onclick=()=>kgo(ki+1);$('kt').onclick=()=>{music=!music;put('music',music);music&&busy?au.play():au.hush();$('kt').textContent=music?t('సంగీతం ఉంది','Music on'):t('సంగీతం లేదు','Music off');$('kt').setAttribute('aria-pressed',music)};
+$('kq').onclick=e=>{const b=e.target.closest('[data-k]');if(!b)return;kgo(KL.findIndex(k=>k[0]+'.'+k[1]==b.dataset.k));scrollTo({top:0,behavior:'smooth'});kplay()};
+const voiceNote=()=>{$('kv').textContent=t('ఏమీ వినిపించకపోతే, ఆయన మాట్లాడుతున్నప్పుడు సౌండ్ పెంచండి. ఫోన్ కాల్ లేదా వాయిస్ కాల్ నడుస్తుంటే సౌండ్ రాకపోవచ్చు.','If you hear nothing, turn up the volume while he is speaking. A phone or voice call can also block the sound.')};
+try{sp?.addEventListener('voiceschanged',voiceNote)}catch{}
+// background music, played live by the browser: a tanpura drone and a slow flute in a five-note scale
+// Music and voice both play in normal media elements, and the page asks for a playback audio session,
+// because phones mute web page sound effects when the silent switch is on.
+const mu=$('music'),loud=()=>{try{navigator.audioSession.type='playback'}catch{}};loud();
+const au={play(){loud();mu.play()?.catch(()=>{})},hush(){try{mu.pause()}catch{}}};
+// recorded voice: voice/<chapter>-<sloka>.mp3 holds three clips back to back (sloka, Telugu, English).
+// voice/voice.json gives each clip's bytes (b), word starts (w), mouth shapes (m) and loudness every 40 ms (e).
+// It plays in a normal media element, and the lips read that element's clock: no sound, no lip movement.
+let VT=null;const urls={},packs={},el=$('voice');
+const timing=()=>VT??=fetch('voice/voice.json').then(r=>{if(!r.ok)throw Error('voice.json '+r.status);return r.json()}).then(q=>{for(const n in q)if(q[n].x){const k=n.slice(0,-2).replace('-','.');[S[k],Ro[k],Mn[k],En[k]]=q[n].x}return q}).catch(e=>{VT=null;throw e});
+const prep=k=>packs[k]??=Promise.all([fetch('voice/'+k+'.mp3').then(r=>{if(!r.ok)throw Error('mp3 '+r.status);return r.arrayBuffer()}),timing()]).then(([a,q])=>{for(const n in q)if(n.slice(0,n.lastIndexOf('-'))==k)urls[n]=URL.createObjectURL(new Blob([a.slice(...q[n].b)],{type:'audio/mpeg'}));return q}).catch(e=>{delete packs[k];throw e});
+const VX={},vmore=c=>VX[c]??=Promise.all([fetch('voice/ch'+c+'.json').then(r=>{if(!r.ok)throw Error('timing '+r.status);return r.json()}),timing()]).then(([a,q])=>Object.assign(q,a)).catch(e=>{delete VX[c];throw e});
+const hush0=(()=>{const n=800,b=new Uint8Array(44+n).fill(128),d=new DataView(b.buffer),w=(o,x)=>[...x].forEach((c,i)=>b[o+i]=c.charCodeAt(0));w(0,'RIFF');d.setUint32(4,36+n,true);w(8,'WAVEfmt ');d.setUint32(16,16,true);d.setUint16(20,1,true);d.setUint16(22,1,true);d.setUint32(24,8000,true);d.setUint32(28,8000,true);d.setUint16(32,1,true);d.setUint16(34,8,true);w(36,'data');d.setUint32(40,n,true);return URL.createObjectURL(new Blob([b],{type:'audio/wav'}))})();
+const begin=u=>{loud();el.src=u;el.muted=false;el.volume=1;const p=el.play();p?.catch(()=>{});return p||Promise.resolve()};
+let sink=null;const follow=(q,box0,my,mixed)=>new Promise((done,bad)=>{let on=null,t0=performance.now(),seen=0;
+ const end=e=>{clearInterval(id);on?.classList.remove('on');(sink||K)?.mouth(0,0);e?bad(e):done()};
+ const id=setInterval(()=>{if(my!=run)return end();const T=el.currentTime,now=performance.now();if(T!=seen){seen=T;t0=now}if(el.ended||T>=q.d-.03&&T)return end();if(now-t0>5000)return end(Error(T?'stopped':'no start'));
+  const x=T-.05,e=+(q.e[Math.floor(T/.04)]||0)/9;let i=-1;while(i+1<q.m.length&&q.m[i+1][0]<=x+.05)i++;const v=q.m[i]||[0,0,0];(sink||K)?.mouth(T&&!el.paused&&e>.08?v[1]/100*.8*(.3+.7*e):0,v[2]);
+  const it=(box0.isConnected?box0:$(box0.id)).querySelectorAll('i');if(!mixed&&it.length==q.w.length){let j=-1;while(j+1<q.w.length&&q.w[j+1]<=x+.03)j++;const w=it[j]||null;if(w!=on){on?.classList.remove('on');w?.classList.add('on');on=w}}},33)});
+const openK=()=>{drawK();voiceNote();if(K)return K.resume();kload??=KrishnaPortrait($('kc'),'krishna.jpg').then(k=>{K=k;if($('krishna').hidden)K.pause();else if(busy)K.talking(true)}).catch(()=>{$('kc').hidden=true})}; // without WebGL the still picture stays
+
+const size=()=>document.documentElement.style.setProperty('--fs',fs+'px');size();
+$('sm').onclick=()=>{fs=Math.max(16,fs-2);size();put('fs',fs)};$('lg').onclick=()=>{fs=Math.min(28,fs+2);size();put('fs',fs)};
+$('q').oninput=drawList;
+let sec=null;
+// the book the app opens with: tap the cover, then each page is read aloud by the person speaking on it
+const BP=[[0,['యుద్ధం ముందు','Before the war']],[3,['అర్జునుడు ఆగిపోయాడు','Arjuna stops']],[7,['కృష్ణుడు మాట్లాడాడు','Krishna speaks']]],bl=[...document.querySelectorAll('#book .leaf')].reverse(),B=$('book');let bi=-1,bt=0;
+const bdraw=()=>{BP.forEach(([n,h],i)=>{const d=bl[i+1];d.querySelector('h2').textContent=t(...h);d.querySelector('p').innerHTML=spans(t(FILM[n][1],FILM[n][2]))});B.querySelectorAll('[data-bl]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.bl==rd));
+ $('bn').textContent=bi<0?t('గీతను తెరవండి','Open the Gita'):bi<2?t('పేజీ తిప్పండి','Turn the page'):t('లోపలికి రండి','Come inside');$('bx').textContent=t('నేరుగా యాప్‌లోకి','Skip to the app');$('bx').style.visibility=bi<2?'':'hidden';bl.forEach((l,i)=>l.inert=i!=bi+1)};
+const inertAll=x=>{document.querySelectorAll('main,nav,#lang').forEach(e=>e.inert=x);document.documentElement.style.overflow=x?'hidden':''};
+const bsay=async(i,gap)=>{const l=ls,f='film-'+l,n=f+'-'+BP[i][0],my=++run,box=bl[i+1].querySelector('p');box.id='bp'+i;const now=!gap&&urls[n];let p=begin(now||hush0);busy=true;if(music)au.play(); // starts inside the tap
+ try{const[q]=await Promise.all([prep(f),p,wait(gap)]);if(my!=run)return;if(!now)await begin(urls[n]);sink={mouth(){}};await follow(q[n],box,my,l!=rd)}catch{}finally{if(my==run){sink=null;busy=false;if(i==2)step('book')}}};
+const bturn=()=>{if(performance.now()-bt<700)return;bt=performance.now();if(bi==2){step('book');return bclose()}el.pause();const l=bl[bi+1];l.classList.add('turned');setTimeout(()=>l.style.zIndex=1+bl.indexOf(l),bi<0?800:560);B.classList.add('open');bi++;bdraw();bsay(bi,bi?0:1500)};
+const bclose=()=>{kstop();B.classList.add('bye');inertAll(false);setTimeout(()=>B.hidden=true,900);document.activeElement?.blur()};
+const bshow=()=>{kstop();bi=-1;bl.forEach((l,i)=>{l.classList.remove('turned');l.style.zIndex=9-i});B.hidden=false;B.classList.remove('bye','open');inertAll(true);bdraw();prep('film-'+ls).catch(()=>{});B.focus({preventScroll:true})};
+$('bk').onclick=$('bn').onclick=bturn;$('bx').onclick=bclose;B.onkeydown=e=>{if(e.key=='Escape')bclose()};
+B.querySelector('.lg').onclick=e=>{const l=e.target.dataset.bl;if(!l||l==rd&&l==ls)return;rd=ls=l;put('read',l);put('listen',l);paint();findV();show();voiceNote();bdraw();prep('film-'+l).catch(()=>{});if(bi>=0)bsay(bi,0)};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-save],[data-copy],[data-mood],[data-done],[data-sec]');if(!b)return;const d=b.dataset;
+ if(d.save){const on=!saved.includes(d.save);saved=on?[d.save,...saved]:saved.filter(x=>x!=d.save);put('saved',saved);document.querySelectorAll(`[data-save="${d.save}"]`).forEach(x=>x.textContent=on?t('దాచాను','Saved'):t('దాచుకోండి','Save'));note(on?t('దాచినవిలో పెట్టాను','Added to Saved'):t('తీసేశాను','Removed'));if(!$('saved').hidden)drawSaved()}
+ if(d.copy){const[c,v]=d.copy.split('.'),T_=`${(rd=='en'?Ro:S)[d.copy]||''}\n\n${mean(c,v)}\n(${t('భగవద్గీత','Bhagavad Gita')} ${d.copy})`;if(window.gitaShare)return gitaShare(T_);navigator.clipboard?.writeText(T_).then(()=>note(t('కాపీ అయింది, WhatsApp లో పేస్ట్ చేయండి','Copied. Paste it in WhatsApp')),()=>note(t('కాపీ కాలేదు','Could not copy')))}
+ if(d.mood){kstop();mood=d.mood;drawHome();mplay();$('ans').scrollIntoView({behavior:'smooth',block:'start'});document.querySelector(`[data-mood="${mood}"]`).focus({preventScroll:true})}
+ if(d.done){const n=+d.done;done=done.includes(n)?done.filter(x=>x!=n):[...done,n];put('done',done);b.textContent=done.includes(n)?t('చదివారు (మళ్లీ మార్చండి)','Read (tap to undo)'):t('చదవడం అయింది','I finished reading')}
+ if(d.sec)sec=d.sec});
+
+const show=()=>{stop();if(!keep)kstop();keep=false;K?.pause();film?.pause();const h=location.hash.slice(1),m=h.match(/^ch-(\d+)$/),n=m&&CH[m[1]-1]?+m[1]:0,v=n?'chapter':['krishna','film','chapters','saved','words'].includes(h)?h:'home';
+ for(const x of['home','krishna','film','chapters','chapter','saved','words'])$(x).hidden=x!=v;
+ document.querySelectorAll('nav a').forEach(a=>{const on=a.hash=='#'+(n?'chapters':v=='film'?'home':v);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+ if(n)drawCh(n);else({home:drawHome,krishna:openK,film:openF,chapters:drawList,saved:drawSaved,words(){}})[v]();
+ scrollTo(0,0);if(n&&sec!=null){const el=$('s'+sec);if(el)scrollTo(0,el.offsetTop-120)}sec=null};
+addEventListener('hashchange',show);
+$('lang').onclick=e=>{const d=e.target.dataset;if(!d.rd&&!d.ls)return;if(d.rd){rd=d.rd;put('read',rd)}else{ls=d.ls;put('listen',ls)}const y=scrollY,open=[...document.querySelectorAll('details[open]')].map(x=>x.dataset.r);paint();findV();show();voiceNote();open.forEach(o=>{const x=document.querySelector(`details[data-r="${o}"]`);if(x)x.open=true});scrollTo(0,y)};
+paint();show();if(!B.hidden)bshow();timing().then(()=>{if(!ready)refresh()}).catch(()=>{});prep(KL[0][0]+'-'+KL[0][1]).catch(()=>{});
+const refresh=()=>{if(!$('krishna').hidden)drawK();if(!$('home').hidden)drawHome();if(!$('saved').hidden)drawSaved();if(!$('chapters').hidden)drawList();document.querySelectorAll('details[open]').forEach(d=>d.dispatchEvent(new Event('toggle')))};
+fetch('slokas.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(a=>{ready=true;for(const r of a){S[r.c+'.'+r.v]=r.t;const k=r.c+'.'+r.v;Mn[k]=r.m;En[k]=r.e;Ro[k]=r.r}},()=>failed=true).then(refresh);
+}</script><script>navigator.serviceWorker?.register('sw.js').catch(()=>{})</script></body></html>
