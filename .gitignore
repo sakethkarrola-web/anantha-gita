@@ -1,0 +1,9 @@
+node_modules/
+www/
+web/
+*.jks
+*.p8
+android/app/src/main/assets/public/
+ios/App/App/public/
+android/.gradle/
+android/app/build/

@@ -1,0 +1,1 @@
+{"appId":"com.ananthagita.app","appName":"Anantha Gita","webDir":"www","backgroundColor":"#0c2f39","ios":{"contentInset":"never"},"plugins":{"SplashScreen":{"launchAutoHide":true,"launchShowDuration":3000,"backgroundColor":"#0c2f39"},"SystemBars":{"insetsHandling":"css","style":"DARK"},"LocalNotifications":{"iconColor":"#1f5c68"}}}
